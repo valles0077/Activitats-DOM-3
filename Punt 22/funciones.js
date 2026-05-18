@@ -1,8 +1,8 @@
-function cambiarTitulo() {
-    let tit = document.getElementById("titulo1")
-    tit.innerText = "Nuevo título"
-}
-
-function recuperarTitulo() {
-    alert(document.getElementById("titulo1").innerText)
+function afegirpunt() {
+    let lista = document.getElementById("lista1")
+    let obj = lista.firstElementChild
+    while (obj != null) {
+        obj.innerText = obj.innerText + "."
+        obj = obj.nextElementSibling
+    }
 }
